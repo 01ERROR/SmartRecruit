@@ -74,4 +74,3 @@ A detailed explanation of the project, methodology, algorithms, datasets, and re
 
 ## 👩‍💻 Author
 
-**Navya Gopika**
